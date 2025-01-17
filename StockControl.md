@@ -1,16 +1,17 @@
 <img src="https://github.com/user-attachments/assets/64209f38-a0a0-4001-82ab-5640687cfc59" alt="Captura de tela_17-1-2025_15154_keep google com" width="250" height="200">
 
+### 
+***
 CONTROLE DE MUDANÇA E VERSÃO
 
 Versão | Data | Mudança
 -- | -- | --
 00.01 | 29/NOV/2024 | Criação da Documentação
-00.02 |   |  
-00.03 |   |  
-00.04 |   |  
-00.05 |   |  
+00.02 | 17/JAN/2025 | Levant. de Requisitos Concluído| 
+00.03 | 17/JAN/2025 |  |
+00.04 |   |  |
 
-RESPONSÁVEL
+### RESPONSÁVEL
 
 Nome | Função
 -- | --
@@ -26,8 +27,7 @@ Antonia Micaely | Frontend
 
 Este documento tem como objetivo descrever e especificar as necessidades do **Mercadinho Avistão Ltda**, que devem ser atendidas pelo produto **StockControl**, bem como definir claramente os requisitos para os desenvolvedores. O **StockControl** será um sistema destinado ao controle de estoque automatizado, buscando otimizar processos internos do mercadinho.
 
-### Público-Alv
-o
+### Público-Alvo
 * **Cliente**: Mercadinho Avistão Ltda.
 * **Usuários**: Operadores de estoque e gerentes.
 * **Desenvolvedores**: Responsáveis pelo desenvolvimento e manutenção do sistema.

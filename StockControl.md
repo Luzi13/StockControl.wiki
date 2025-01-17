@@ -10,3 +10,10 @@ Este documento tem como objetivo descrever e especificar as necessidades do **Me
 
 # 2. Escopo do Produto
 ## 2.1 Nome de produto e de seus componentes principais.
+|**StockControl** (Componente único que inclui funcionalidades de cadastro, controle e organização do estoque.)|
+|---------------------|
+
+
+
+
+

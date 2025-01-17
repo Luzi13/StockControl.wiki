@@ -11,15 +11,15 @@ Versão | Data | Mudança
 00.03 | 17/JAN/2025 |  |
 00.04 |   |  |
 
-### RESPONSÁVEL
+### Equipe
 
 Nome | Função
 -- | --
-Nailine Alves | Frontend
-Marielle Katheen | Backend
-Luziele Maria | Frontend
-Lana Jessica | Documentação
-Antonia Micaely | Frontend
+Nailine Alves | FRONTEND
+Marielle Katheen | BACKEND
+Antônia Micaely |FRONTEND
+Luziele Maria | FRONTEND
+Lanna Jéssica | ANALISTA
 
 
 # 1. Introdução 

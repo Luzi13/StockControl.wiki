@@ -1,5 +1,9 @@
 
-![Captura de tela_17-1-2025_15154_keep google com](https://github.com/user-attachments/assets/64209f38-a0a0-4001-82ab-5640687cfc59)
+
+<img src="https://github.com/user-attachments/assets/64209f38-a0a0-4001-82ab-5640687cfc59" alt="Captura de tela_17-1-2025_15154_keep google com" width="250" height="200">
+
+
+
 
 
 # 1. Introdução 

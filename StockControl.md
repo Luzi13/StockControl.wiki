@@ -88,4 +88,53 @@ Número | Nome | Formato | Tipo | Restrição
 2 | Senha | Texto (Até 8 caract.) | Obrigatório | Alterável e substituída pelo caractere “・”
 3 | Cargo | Texto (Até 20 caract.) | Obrigatório | Alterável
 
+### 2. Tela de Cadastro de Produtos
+(Layout sugerido)
 
+* **Ator**: Operador de estoque/Gerente
+* **Descrição**: Formulário para cadastro de mercadorias.
+
+![Captura de tela_17-1-2025_143525_keep google com](https://github.com/user-attachments/assets/b0bf72cd-5c77-407d-a46f-a596a506da21)
+
+### 42. Campos
+
+Número | Nome | Formato | Tipo | Restrição
+-- | -- | -- | -- | --
+1 | Código | Inteiro (Até 12 caract.) | Obrigatório | Alterável
+2 | Descrição | Texto (Até 60 caract.) | Obrigatório | Alterável.
+3 | Categoria | Texto (Até 40 caract.) | Obrigatório | Alterável.
+4 | Preço | Float (Até 5 caract.) | Obrigatório | Valores positivos
+5 | Quantidade | Inteiro (Até 5 caract.) | Obrigatório | Valores positivos
+6 | Setor | Texto (Até 10 caract.) | Obrigatório | Alterável.
+
+### 3. Tela de Lista de Produtos
+(Layout sugerido)
+
+* **Ator**: Operador de estoque/Gerente
+* **Descrição**: Exibe a lista organizada das mercadorias armazenadas no estoque, com opções de exclusão, edição, filtro e ordenação.
+
+![Captura de tela_17-1-2025_143910_keep google com](https://github.com/user-attachments/assets/2bc7487b-d90e-4fef-ada7-a73491e75d9d)
+
+# **5. Fluxos de Uso**
+## Exemplo 1: Cadastro de Produto
+||
+|---------------------------------------------------|
+|1. O operador acessa a **Tela de Cadastro de Produtos**.|
+|2. Insere os dados obrigatórios (código, descrição, etc.).|
+|3. Confirma o cadastro, e o sistema valida os dados e os salva no banco.|
+
+## Exemplo 2: Notificação de Reposição
+||
+|-------------------------------------|
+|1. O sistema verifica o estoque periodicamente.|
+|2. Identifica um item abaixo do limite definido.|
+|3. Envia uma notificação ao operador/gerente|
+
+# 6. Diagrama Caso de Uso
+
+![diagrama de caso de uso](https://github.com/user-attachments/assets/c4e60bf8-aa3f-430b-b0a9-59c5b6550135)
+
+# 7. Diagrama de Classe
+![StockControl2 drawio](https://github.com/user-attachments/assets/6ebb668f-5252-496e-8a41-44532726a6a0)
+
+# 8. Conclusão

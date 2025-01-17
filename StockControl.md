@@ -96,7 +96,7 @@ Número | Nome | Formato | Tipo | Restrição
 
 ![Captura de tela_17-1-2025_143525_keep google com](https://github.com/user-attachments/assets/b0bf72cd-5c77-407d-a46f-a596a506da21)
 
-### 42. Campos
+### 4.2. Campos
 
 Número | Nome | Formato | Tipo | Restrição
 -- | -- | -- | -- | --
@@ -113,7 +113,7 @@ Número | Nome | Formato | Tipo | Restrição
 * **Ator**: Operador de estoque/Gerente
 * **Descrição**: Exibe a lista organizada das mercadorias armazenadas no estoque, com opções de exclusão, edição, filtro e ordenação.
 
-![Captura de tela_17-1-2025_143910_keep google com](https://github.com/user-attachments/assets/2bc7487b-d90e-4fef-ada7-a73491e75d9d)
+![Captura de tela_17-1-2025_143910_keep google com](https://github.com/user-attachments/assets/7de787f1-5419-4473-86c8-c051f7198a29)
 
 # **5. Fluxos de Uso**
 ## Exemplo 1: Cadastro de Produto
@@ -138,3 +138,4 @@ Número | Nome | Formato | Tipo | Restrição
 ![StockControl2 drawio](https://github.com/user-attachments/assets/6ebb668f-5252-496e-8a41-44532726a6a0)
 
 # 8. Conclusão
+O **StockControl** é projetado para atender às necessidades específicas do Mercadinho Avistão Ltda., otimizando o gerenciamento de estoque e prevenindo problemas comuns. Com os requisitos e melhorias implementados, espera-se um sistema funcional, intuitivo e confiável.
